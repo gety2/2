@@ -1,0 +1,237 @@
+{
+  "textures": {
+    "saturn": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": false
+    },
+    "saturn_rings": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 8,
+      "innerRadius": 1.17,
+      "outerRadius": 2.339
+    },
+    "uranus": {
+      "tiers": [
+        1,
+        2
+      ],
+      "w": 2048,
+      "h": 1024,
+      "filled": false
+    },
+    "sun": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": false
+    },
+    "mercury": {
+      "tiers": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096,
+      "filled": false
+    },
+    "venus": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": false
+    },
+    "earth_day": {
+      "tiers": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096,
+      "filled": false
+    },
+    "earth_night": {
+      "tiers": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096,
+      "filled": false
+    },
+    "earth_clouds": {
+      "tiers": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096
+    },
+    "earth_specular": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048
+    },
+    "moon": {
+      "tiers": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096,
+      "filled": false
+    },
+    "mars": {
+      "tiers": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096,
+      "filled": false
+    },
+    "jupiter": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": false
+    },
+    "neptune": {
+      "tiers": [
+        1,
+        2
+      ],
+      "w": 2048,
+      "h": 1024,
+      "filled": false
+    },
+    "io": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "europa": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "ganymede": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "callisto": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "titan": {
+      "tiers": [
+        1,
+        2
+      ],
+      "w": 2048,
+      "h": 1024,
+      "filled": true
+    },
+    "triton": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "pluto": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "charon": {
+      "tiers": [
+        1,
+        2,
+        4
+      ],
+      "w": 4096,
+      "h": 2048,
+      "filled": true
+    },
+    "sky": {
+      "tiers": [
+        2,
+        4,
+        8
+      ],
+      "w": 8192,
+      "h": 4096,
+      "stars": 700
+    }
+  },
+  "generated": "2026-12-17T13:28:13.998Z"
+}

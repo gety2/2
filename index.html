@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="SOLAR — інтерактивна 3D-модель Сонячної системи з реальними положеннями планет на сьогодні." />
+    <title>SOLAR — Сонячна система в 3D</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='14' fill='%23F5B544'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F5B544' stroke-opacity='.45' stroke-width='2'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Тривимірна модель Сонячної системи"></canvas>
+    <div id="labels" aria-hidden="false"></div>
+
+    <div id="loader" role="status" aria-live="polite">
+      <div class="loader-logo" aria-label="SOLAR">SOLAR</div>
+      <div class="loader-bar" role="progressbar" aria-label="Завантаження" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+    </div>
+
+    <div id="fatal" role="alert" hidden></div>
+
+    <div id="ui" hidden>
+      <header class="top-left">
+        <div class="logo" aria-label="SOLAR">SOLAR</div>
+        <section id="info" class="info" aria-live="polite">
+          <h1 id="info-name"></h1>
+          <p id="info-fact"></p>
+        </section>
+      </header>
+
+      <div class="top-center">
+        <div class="glass pill timebar" role="group" aria-label="Швидкість часу">
+          <button class="tb" data-speed="0" aria-label="Пауза" title="Пауза (пробіл)"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="3" width="3" height="10" rx="1"/><rect x="9.5" y="3" width="3" height="10" rx="1"/></svg></button>
+          <span class="sep" aria-hidden="true"></span>
+          <button class="tb" data-speed="0.25" aria-label="Швидкість 0,25×">0,25×</button>
+          <button class="tb" data-speed="1" aria-label="Швидкість 1×">1×</button>
+          <button class="tb" data-speed="5" aria-label="Швидкість 5×">5×</button>
+        </div>
+        <button id="date" class="date" aria-label="Дата симуляції. Натисни, щоб повернутися до сьогодні" title="Повернутися до сьогодні"></button>
+      </div>
+
+      <div class="top-right">
+        <button class="glass round icon" id="btn-labels" aria-label="Підписи (L)" aria-pressed="true" title="Підписи (L)"><span class="aa">Aa</span></button>
+        <button class="glass round icon" id="btn-orbits" aria-label="Орбіти (O)" aria-pressed="true" title="Орбіти (O)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="9.5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5" transform="rotate(-18 12 12)"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg>
+        </button>
+        <button class="glass round icon" id="btn-fullscreen" aria-label="Повний екран" aria-pressed="false" title="Повний екран">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="glass round icon" id="btn-help" aria-label="Довідка (?)" aria-haspopup="dialog" title="Довідка (?)"><span class="q">?</span></button>
+      </div>
+
+      <div id="hint" class="hint" aria-hidden="true"></div>
+
+      <nav class="dock-wrap" aria-label="Тіла Сонячної системи">
+        <div id="dock" class="glass dock"></div>
+      </nav>
+      <div id="more-menu" class="glass menu" role="menu" aria-label="Ще" hidden></div>
+
+      <dialog id="help" class="glass help" aria-labelledby="help-title"></dialog>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
